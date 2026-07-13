@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" type="image/jpg" href="Assets/TB-logo-removebg-preview.png" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@5"
+    rel="stylesheet"
+    type="text/css"
+  />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Home</title>
+</head>
+
+<body class="overflow-x-hidden">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="bg-white shadow-md relative z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-2">
+        <img
+          src="Assets/TB-logo.png"
+          alt="Tourism Bangladesh"
+          class="h-10 w-auto object-contain"
+        />
+
+        <span class="text-xl font-bold text-green-600">
+          Tourism Bangladesh
+        </span>
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+        <li><a href="Home.html" class="hover:text-green-600 transition">Home</a></li>
+        <li><a href="AboutUs.html" class="hover:text-green-600 transition">About Us</a></li>
+        <li><a href="Services.html" class="hover:text-green-600 transition">Services</a></li>
+        <li><a href="ContactUs.html" class="hover:text-green-600 transition">Contact Us</a></li>
+        <li><a href="Tourism.html" class="hover:text-green-600 transition">Tourism</a></li>
+        <li><a href="Faq.html" class="hover:text-green-600 transition">FAQ</a></li>
+        <li><a href="Blog.html" class="hover:text-green-600 transition">Blog</a></li>
+        <li><a href="Gallery.html" class="hover:text-green-600 transition">Gallery</a></li>
+
+        <li>
+          <a
+            href="#"
+            onclick="logoutUser()"
+            class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition"
+          >
+            Log Out
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="menu-btn"
+        class="md:hidden text-gray-700 focus:outline-none relative z-50"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-7 w-7"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden px-6 pb-4 bg-white shadow-md"
+    >
+      <ul class="space-y-4 font-medium text-gray-700">
+        <li><a href="Home.html" class="block hover:text-green-600">Home</a></li>
+        <li><a href="AboutUs.html" class="block hover:text-green-600">About Us</a></li>
+        <li><a href="Services.html" class="block hover:text-green-600">Services</a></li>
+        <li><a href="ContactUs.html" class="block hover:text-green-600">Contact Us</a></li>
+        <li><a href="Tourism.html" class="block hover:text-green-600">Tourism</a></li>
+        <li><a href="Faq.html" class="block hover:text-green-600">FAQ</a></li>
+        <li><a href="Blog.html" class="block hover:text-green-600">Blog</a></li>
+        <li><a href="Gallery.html" class="block hover:text-green-600">Gallery</a></li>
+
+        <li>
+          <a
+            href="#"
+            onclick="logoutUser()"
+            class="block text-center bg-green-600 text-white py-2 rounded-lg hover:bg-green-700"
+          >
+            Log Out
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header
+    id="hero"
+    class="relative min-h-[85vh] md:min-h-screen flex items-center justify-center text-center bg-cover bg-center transition-all duration-1000"
+    style="background-image: url('Images/bandarban.png');"
+  >
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/55"></div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-3xl px-4 sm:px-6">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3">
+        Welcome to
+        <span class="text-green-400">Tourism Bangladesh</span>
+      </h1>
+
+      <h2 class="text-xl sm:text-2xl md:text-3xl font-semibold text-white mb-4">
+        Explore the Hidden Beauty of Bangladesh
+      </h2>
+
+      <p class="text-base sm:text-lg text-gray-200 mb-6 leading-relaxed">
+        From Bandarban’s hills to Saint Martin’s blue waters,
+        explore breathtaking destinations and unforgettable journeys.
+      </p>
+
+      <a
+        href="Tourism.html"
+        class="inline-block px-6 py-3 text-base sm:text-lg bg-green-600 text-white rounded-lg hover:bg-green-700 transition"
+      >
+        Explore Tours
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+
+    <!-- ABOUT -->
+    <section class="p-5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">
+          Tourism Bangladesh <br />
+          Is a
+          <span class="text-green-500">Reputable</span>
+          Travel agency in
+          <span class="text-green-500">Bangladesh</span>
+        </h2>
+
+        <p class="text-gray-600 text-center max-w-2xl mx-auto leading-relaxed">
+          At Tourism Bangladesh, we are passionate about showcasing the incredible beauty and rich culture of our country.
+          We proudly offer a wide range of travel services at the most affordable prices in Bangladesh.
+        </p>
+      </div>
+
+      <div class="text-center mb-5">
+        <a
+          href="AboutUs.html"
+          class="inline-block px-6 py-3 text-base sm:text-lg bg-green-600 text-white rounded-lg hover:bg-green-700 transition"
+        >
+          Know More
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gradient-to-br from-gray-900 to-black text-gray-300">
+
+    <div class="max-w-7xl mx-auto px-6 py-12">
+
+      <div class="border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
+        © 2026 Tourism Bangladesh. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+
+    /* LOGIN GUARD */
+    if (sessionStorage.getItem("auth") !== "true") {
+      window.location.replace("index.html");
+    }
+
+    /* LOGOUT */
+    function logoutUser() {
+      sessionStorage.removeItem("auth");
+      window.location.replace("index.html");
+    }
+
+    /* MOBILE NAVBAR TOGGLE */
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", function () {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+    });
+
+  </script>
+
+  <!-- External JS -->
+  <!-- <script src="HomePage/header.js"></script> -->
+  <!-- <script src="HomePage/navbar.js"></script> -->
+
+</body>
+</html>

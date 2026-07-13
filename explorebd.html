@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <link rel="icon" type="images/jpg" href="Assets/TB-logo-removebg-preview.png">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Explore Bangladesh</title>
+</head>
+<body class="bg-gray-100">
+    <!-- Navbar -->
+<nav class="bg-white shadow-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+      <img 
+        src="Assets/TB-logo.png"  
+        alt="Tourism Bangladesh"
+        class="h-10 w-auto object-contain"
+      >
+      <span class="text-xl font-bold text-green-600">
+        Tourism Bangladesh
+      </span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-8 font-medium text-gray-700">
+      <li><a href="Home.html" class="hover:text-green-600 transition">Home</a></li>
+      <li><a href="AboutUs.html" class="hover:text-green-600 transition">About Us</a></li>
+      <li><a href="Services.html" class="hover:text-green-600 transition">Services</a></li>
+      <li><a href="ContactUs.html" class="hover:text-green-600 transition">Contact Us</a></li>
+      <li><a href="Tourism.html" class="hover:text-green-600 transition">Tourism</a></li>
+      <li><a href="Faq.html" class="hover:text-green-600 transition">FAQ</a></li>
+      <li><a href="Blog.html" class="hover:text-green-600 transition">Blog</a></li>
+      <li><a href="Gallery.html" class="hover:text-green-600 transition">Gallery</a></li>
+      <li>
+        <a href="#" onclick="logoutUser()" 
+   class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
+  Log Out
+</a>
+      </li>
+    </ul>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+    <ul class="space-y-4 font-medium text-gray-700">
+      <li><a href="Home.html" class="block hover:text-green-600">Home</a></li>
+      <li><a href="AboutUs.html" class="block hover:text-green-600">About Us</a></li>
+      <li><a href="Services.html" class="block hover:text-green-600">Services</a></li>
+      <li><a href="ContactUs.html" class="block hover:text-green-600">Contact Us</a></li>
+      <li><a href="Tourism.html" class="block hover:text-green-600">Tourism</a></li>
+      <li><a href="Faq.html" class="block hover:text-green-600">FAQ</a></li>
+      <li><a href="Blog.html" class="block hover:text-green-600">Blog</a></li>
+      <li><a href="Gallery.html" class="block hover:text-green-600">Gallery</a></li>
+        <a href="#" onclick="logoutUser()" 
+   class="block text-center bg-green-600 text-white py-2 rounded-lg hover:bg-green-700">
+  Log Out
+</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header class="text-center mt-12">
+    <h1 class="text-4xl font-bold">
+        <span class="text-green-600">Explore Bangladesh</span> with Regular Packages
+    </h1>
+    <p class="text-gray-600 mt-4">
+        Discover the beauty and culture of Bangladesh with us.
+    </p>
+</header>
+
+<!-- ================= TOUR CARDS ================= -->
+ <main>
+
+<section class="max-w-7xl mx-auto px-6 py-12">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+    
+    <!-- Card 1 -->
+    <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/bandarban.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Bandarban</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">3999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+          <!-- <p>💺 Seat Availability: <span class="font-medium text-green-600">17</span></p> -->
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Bandarban',
+              'Bandarban is famous for Nilgiri hills, waterfalls and tribal culture.',
+              '3999 BDT',
+              '3 Nights / 2 Days',
+              'Nilgiri Hills, Waterfalls, Tribal Culture',
+              'Scenic Hills, Natural Waterfalls, Rich Tribal Heritage'
+
+            )">
+            Details
+          </button>
+             <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Bandarban', '3 Nights / 2 Days - 3999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/sajek.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Sajek</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">4999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Sajek',
+              'Sajek is a hill station and a popular tourist destination in Bangladesh.',
+              '4999 BDT',
+              '3 Nights / 2 Days',
+              'Sajek Valley, Hill Stations',
+              'Pristine Valleys, Scenic Hill Stations'
+            )">
+            Details
+          </button>
+           <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Sajek', '3 Nights / 2 Days - 4999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/rangamati.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Rangamati</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">3999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Rangamati',
+              'Rangamati is a district in the Chittagong Hill Tracts region of Bangladesh.',
+              '3999 BDT',
+              '3 Nights / 2 Days',
+              'Rangamati Lake, Hill Stations',
+              'Beautiful Lake, Scenic Hill Stations'
+            )">
+            Details
+          </button>
+            <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Rangamati', '3 Nights / 2 Days - 3999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 (example placeholder, duplicate as needed) -->
+    <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/sylhet.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Sylhet</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">3999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Sylhet',
+              'Sylhet is famous for tea gardens and scenic landscapes.',
+              '3999 BDT',
+              '3 Nights / 2 Days',
+              'Tea Gardens, Scenic Landscapes',
+              'Famous Tea Plantations, Beautiful Views'
+
+            )">
+            Details
+          </button>
+          <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Sylhet', '3 Nights / 2 Days - 3999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 5 -->
+<div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/coxbazar.jpg" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Cox's Bazar</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">4999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Coxs Bazar',
+              'Coxs Bazar is famous for its long coastline and beautiful beaches.',
+              '4999 BDT',
+              '3 Nights / 2 Days',
+              'Coxs Bazar Beach, Long Coastline',
+              'Beautiful Beaches, Scenic Landscapes'
+            )">
+            Details
+          </button>
+          <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Coxs Bazar', '3 Nights / 2 Days - 4999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+    <!-- card 6 -->
+     <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/saintmartin.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Saint Martin</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">7999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Saint Martin',
+              'Saint Martin is known for its pristine beaches and crystal-clear waters.',
+              '7999 BDT',
+              '3 Nights / 2 Days',
+              'Paradise Beach, Crystal Clear Waters',
+              'Pristine Beaches, Crystal Clear Waters'
+
+            )">
+            Details
+          </button>
+          <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Saint Martin', '3 Nights / 2 Days - 7999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 7 -->
+
+    <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/sunamganj.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Sunamganj</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">6999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Sunamganj',
+              'Sunamganj is known for its rich cultural heritage and natural beauty.',
+              '6999 BDT',
+              '3 Nights / 2 Days',
+              'Sunamganj Bazar, Cultural Heritage',
+              'Rich Cultural Heritage, Natural Beauty'
+            )">
+            Details
+          </button>
+          <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Sunamganj', '3 Nights / 2 Days - 6999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 8 -->
+     <div class="card bg-base-100 shadow-xl flex flex-col">
+      <figure class="h-48 overflow-hidden">
+        <img class="w-full h-full object-cover rounded-t-xl" src="Images/kuakata.png" />
+      </figure>
+      <div class="card-body p-5 flex flex-col justify-between flex-1">
+        <h2 class="card-title text-lg">Kuakata</h2>
+        <div class="text-sm text-gray-600 space-y-1">
+          <p>💰 Price: <span class="text-green-600 font-semibold">3999 BDT</span></p>
+          <p>⏳ Duration: <span class="font-medium">3 Nights / 2 Days</span></p>
+        </div>
+        <div class="card-actions flex justify-between items-center mt-4">
+          <button class="btn btn-sm"
+            onclick="openModal(
+              'Kuakata',
+              'Kuakata is known for its beautiful beaches and sunset views.',
+              '3999 BDT',
+              '3 Nights / 2 Days',
+              'Kuakata Beach, Sunset Views',
+              'Beautiful Beaches, Stunning Sunset'
+
+            )">
+            Details
+          </button>
+           <button class="bg-green-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-green-700 transition"
+    onclick="openBookingModal('Kuakata', '3 Nights / 2 Days - 3999 BDT Per Person and Bus seat is available by maintaining the first come first serve basis')">
+  Book Now
+</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- if family or couple or group tour then show this section otherwise hide this section -->
+
+
+ </main>
+<section class="text-center bg-white py-16">
+  <h1 class="text-2xl sm:text-4xl md:text-3xl font-bold leading-snug sm:leading-tight md:leading-tight text-gray-900">
+    If You Are Want To Travel With Your <br>
+    <span class="text-green-600">Family, Couple, or Friends</span> <br>
+    Then Contact With Us
+  </h1>
+
+  <p class="text-gray-600 mt-6 text-base sm:text-lg md:text-xl max-w-2xl mx-auto">
+    Discover the beauty, culture, and hidden gems of Bangladesh with our specially curated travel packages.
+  </p>
+
+  <!-- Call to Action -->
+  <div class="mt-8">
+    <a href="ContactUs.html" class="inline-block bg-green-600 text-white px-8 py-3 rounded-lg text-lg font-medium hover:bg-green-700 transition-all shadow-lg hover:shadow-xl">
+      Contact Us Now
+    </a>
+  </div>
+</section>
+
+<!-- ================= MODAL ================= -->
+
+<dialog id="detailsModal" class="modal">
+  <div class="modal-box">
+    
+    <h3 id="modalTitle" class="font-bold text-lg mb-2"></h3>
+
+    <p id="modalDescription" class="py-2 text-gray-600"></p>
+
+    <!-- Price & Duration inside modal -->
+    <div class="mt-4 text-sm space-y-1">
+      <p>💰 Price : <span id="modalPrice" class="text-green-600 font-semibold"></span></p>
+      <p>⏳ Duration : <span id="modalDuration" class="font-medium"></span></p>
+      <p>📍 Spot Exploration : <span id="modalSpot" class="font-medium"></span></p>
+      <p>⚡ Highlights : <span id="modalHighlights" class="font-medium"></span></p>
+      <p>💺 Seat Availability : <span id="modalSeat" class="font-medium"></span></p>
+    </div>
+
+    <div class="modal-action">
+      <form method="dialog">
+        <button class="btn">Close</button>
+      </form>
+    </div>
+
+  </div>
+</dialog>
+
+<!-- book modal  -->
+ <!-- ================= BOOKING MODAL ================= -->
+<!-- ================= BOOKING MODAL ================= -->
+<dialog id="bookingModal" class="modal">
+  <div class="modal-box">
+    <h3 class="font-bold text-lg mb-4" id="bookingPackageName">Booking</h3>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Full Name" required
+        class="w-full px-3 py-2 rounded-lg border mb-3">
+
+      <input type="email" id="email" placeholder="Email" required
+        class="w-full px-3 py-2 rounded-lg border mb-3">
+
+      <input type="tel" id="phone" placeholder="Phone Number" required
+        class="w-full px-3 py-2 rounded-lg border mb-3">
+
+      <input type="number" id="guests" placeholder="Number of Guests" required min="1"
+        class="w-full px-3 py-2 rounded-lg border mb-3">
+
+      <p class="text-sm text-gray-600 mb-3">
+        Package: <span id="bookingPackageDetails"></span>
+      </p>
+
+      <!-- Payment method instructions -->
+      <div class="mb-3">
+        <label class="block mb-1 font-medium">Payment Method</label>
+        <p class="text-gray-700 text-sm mb-2">Send the total amount via bKash to: <strong>01568931456</strong></p>
+        <input type="text" id="transactionId" placeholder="Enter bKash Transaction ID" required
+          class="w-full px-3 py-2 rounded-lg border">
+      </div>
+
+      <div class="flex justify-end gap-3 mt-3">
+        <button type="button" onclick="closeBookingModal()" class="btn btn-outline">Cancel</button>
+        <button type="submit" class="btn bg-green-600 text-white hover:bg-green-700">Book Now</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+
+<footer class="bg-gradient-to-br from-gray-900 to-black text-gray-300">
+  <div class="max-w-7xl mx-auto px-6 py-12">
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Explore -->
+      <div>
+        <h1 class="text-xl font-semibold text-white mb-4">Explore</h1>
+        <p class="text-gray-400 leading-relaxed mb-4">
+          Discover breathtaking destinations and unforgettable experiences
+          with our curated travel guides across Bangladesh.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex gap-4 mt-4">
+          
+          <!-- Facebook -->
+          <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-blue-600 transition">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12a10 10 0 10-11.5 9.9v-7H7v-3h3.5V9.5c0-3.5 2.1-5.5 5.3-5.5 1.5 0 3 .3 3 .3v3.3h-1.7c-1.7 0-2.3 1.1-2.3 2.2V12H19l-.6 3h-2.9v7A10 10 0 0022 12z"/>
+            </svg>
+          </a>
+
+          <!-- Instagram -->
+          <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-pink-500 transition">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 110 10 5 5 0 010-10zm6.5-.8a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/>
+            </svg>
+          </a>
+
+          <!-- YouTube -->
+          <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-red-600 transition">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23.5 6.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.3-1C16.8 2.5 12 2.5 12 2.5h0s-4.8 0-8.3.4c-.5.1-1.4.1-2.3 1C.7 4.6.5 6.2.5 6.2S0 8 0 9.8v1.4C0 13 0 14.8.5 16.6c0 0 .2 1.6.9 2.3.9.9 2.1.9 2.6 1 1.9.2 8 .4 8 .4s4.8 0 8.3-.4c.5-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3.5-1.8.5-3.6.5-3.6V9.8c0-1.8-.5-3.6-.5-3.6zM9.8 14.6V7.9l6.2 3.3-6.2 3.4z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h1 class="text-xl font-semibold text-white mb-4">Contact</h1>
+        <p class="text-gray-400 mb-2">Get in touch with us anytime.</p>
+        <p class="text-gray-400">📧 r17.gfx@gmail.com</p>
+        <p class="text-gray-400">📞 +880 1618 965 750</p>
+      </div>
+
+      <!-- Feedback -->
+      <div>
+        <h2 class="text-xl font-semibold text-white mb-4">
+          Give Us Your Feedback
+        </h2>
+
+        <form class="space-y-4">
+          <input type="email" placeholder="Your Email"
+            class="w-full px-3 py-2 rounded-lg bg-gray-800 border border-gray-700
+                   text-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500">
+
+          <textarea rows="3" placeholder="Your Feedback"
+            class="w-full px-3 py-2 rounded-lg bg-gray-800 border border-gray-700
+                   text-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+
+          <button type="submit"
+            class="w-full bg-green-600 text-white py-2 rounded-lg
+                   hover:bg-green-700 transition transform hover:scale-105">
+            Send Feedback
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="border-t border-gray-800 mt-10 pt-6 text-center text-sm text-gray-500">
+      © 2026 Tourism Bangladesh. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+<!-- Firebase -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-analytics.js";
+  import { getDatabase, ref, push } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-database.js";
+  import { getAuth, signOut } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-auth.js";
+
+const auth = getAuth();
+
+window.logoutUser = function () {
+  signOut(auth)
+    .then(() => {
+      alert("Logged out!");
+      window.location.href = "index.html";
+    })
+    .catch((error) => {
+      alert(error.message);
+    });
+};
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyCriaPq2KbtuPZtMtuHQhLH7zWUTjwMOfQ",
+    authDomain: "tourism-bangladesh-official.firebaseapp.com",
+    databaseURL: "https://tourism-bangladesh-official-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "tourism-bangladesh-official",
+    storageBucket: "tourism-bangladesh-official.firebasestorage.app",
+    messagingSenderId: "900176892229",
+    appId: "1:900176892229:web:dbf383a38895f9337eee2c",
+    measurementId: "G-5FYLYPQ8B6"
+  };
+
+  // ✅ सही order
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  const db = getDatabase(app);
+
+  // ✅ Modal functions
+  window.openModal = function(title, description, price, duration, spot, highlights) {
+    document.getElementById("modalTitle").innerText = title;
+    document.getElementById("modalDescription").innerText = description;
+    document.getElementById("modalPrice").innerText = price;
+    document.getElementById("modalDuration").innerText = duration;
+    document.getElementById("modalSpot").innerText = spot;
+    document.getElementById("modalHighlights").innerText = highlights;
+    document.getElementById("detailsModal").showModal();
+  }
+
+  window.openBookingModal = function(packageName, packageDetails) {
+    document.getElementById('bookingPackageName').innerText = packageName;
+    document.getElementById('bookingPackageDetails').innerText = packageDetails;
+    document.getElementById('bookingModal').showModal();
+  }
+
+  window.closeBookingModal = function() {
+    document.getElementById('bookingModal').close();
+  }
+
+  // ✅ Booking submit
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const bookingData = {
+      name: document.getElementById('name').value,
+      email: document.getElementById('email').value,
+      phone: document.getElementById('phone').value,
+      guests: document.getElementById('guests').value,
+      package: document.getElementById('bookingPackageName').innerText,
+      details: document.getElementById('bookingPackageDetails').innerText,
+      trxId: document.getElementById('transactionId').value,
+      paymentStatus: "Pending"
+    };
+
+    push(ref(db, 'bookings'), bookingData)
+      .then(() => {
+        alert("✅ Booking submitted!");
+        closeBookingModal();
+        document.getElementById('bookingForm').reset();
+      })
+      .catch((error) => {
+        console.error(error);
+        alert("❌ Error saving booking");
+      });
+      
+  });
+</script>
+<script src="HomePage/navbar.js"></script>
+<script src="Tourism/tourismbddetails.js"></script>
+<script src="LoginPage/logout.js"></script>
+<script type="module" src="auth.js"></script>
+
+
+
+</body>
+</html>

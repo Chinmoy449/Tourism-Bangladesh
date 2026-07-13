@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" type="images/jpg" href="Assets/TB-logo-removebg-preview.png">
+  <!-- Tailwind + DaisyUI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Tourism Bangladesh | Login</title>
+</head>
+
+<body class="min-h-screen bg-[url('./Images/bandarban.png')] bg-cover bg-center flex items-center justify-center">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <!-- Login Card -->
+  <div class="relative z-10 w-[90%] max-w-md backdrop-blur-xl bg-white/20
+              border border-white/30 rounded-3xl shadow-2xl">
+
+    <!-- Header -->
+    <div class="h-32 bg-[url('./Images/bg.png')] bg-cover bg-center flex items-center justify-center">
+      <h1 class="text-2xl font-extrabold text-white text-center">
+        Welcome to <br> Tourism Bangladesh
+      </h1>
+    </div>
+
+    <!-- Form -->
+    <form class="p-8">
+
+      <!-- Email -->
+<!-- Email -->
+<div class="mb-4">
+  <label class="font-semibold text-white">Email Address</label>
+  <input
+    type="email"
+    placeholder="Enter your email address"
+    class="input input-bordered w-full bg-[#f4f5f7] mt-2 rounded-3xl"
+    id="email"
+  />
+</div>
+
+<!-- Password -->
+<div class="mb-6">
+  <label class="font-semibold text-white">Password</label>
+  <input
+    type="password"
+    placeholder="Enter password"
+    class="input input-bordered w-full bg-[#f4f5f7] mt-2 rounded-3xl"
+    id="password"
+  />
+</div>
+  <!-- ✅ Forgot Password -->
+      <p class="text-right text-sm mb-4">
+        <a href="#" id="forgotPassword" class="text-green-400 hover:underline">
+          Forgot Password?
+        </a>
+      </p>
+<!-- Button -->
+<button
+  class="btn w-full rounded-3xl bg-green-600 hover:bg-green-700 text-white font-semibold"
+  id="loginButton">
+  Login
+</button>
+
+<!-- Create account -->
+<p class="text-sm text-center text-gray-300 mt-4">
+  New here?
+  <a href="register.html"
+     class="text-green-500 font-medium hover:underline">
+     Create an account
+  </a>
+</p>
+
+    </form>
+  </div>
+<!-- firebase  -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, sendPasswordResetEmail } 
+from "https://www.gstatic.com/firebasejs/12.12.0/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCriaPq2KbtuPZtMtuHQhLH7zWUTjwMOfQ",
+  authDomain: "tourism-bangladesh-official.firebaseapp.com",
+  projectId: "tourism-bangladesh-official",
+  appId: "1:900176892229:web:dbf383a38895f9337eee2c"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+// ✅ LOGIN
+document.getElementById("loginButton").addEventListener("click", (e) => {
+  e.preventDefault();
+
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+
+  if (!email || !password) {
+    alert("❌ Please fill all fields");
+    return;
+  }
+
+  signInWithEmailAndPassword(auth, email, password)
+    .then((userCredential) => {
+      const user = userCredential.user;
+
+      if (user.emailVerified) {
+
+        // ✅ SESSION SAVE (IMPORTANT)
+        sessionStorage.setItem("auth", "true");
+
+        window.location.replace("Home.html");
+
+      } else {
+        alert("Please verify your email first!");
+      }
+    })
+    .catch(() => {
+      alert("Invalid email or password");
+    });
+});
+
+
+// ✅ FORGOT PASSWORD
+document.getElementById("forgotPassword").addEventListener("click", (e) => {
+  e.preventDefault();
+
+  const email = document.getElementById("email").value.trim();
+
+  if (!email) {
+    alert("Enter email first");
+    return;
+  }
+
+  sendPasswordResetEmail(auth, email)
+    .then(() => alert("Reset email sent"))
+    .catch(err => alert(err.message));
+});
+</script>
+ <!-- <script src="LoginPage/script.js"></script> -->
+</body>
+</html>
